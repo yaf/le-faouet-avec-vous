@@ -1,9 +1,9 @@
 ---
-title: Contact
+title: "Contact"
 order: 3
+in_menu: true
 ---
+* [instagram.com/lefaouetavecvous2026](https://www.instagram.com/lefaouetavecvous2026)
+* [facebook.com/lefaouetavecvous2026](https://www.facebook.com/lefaouetavecvous2026/)
 
-L'Échappée Belle est actuellement composée de 6 membres.
-
-Pour nous contacter : [coucou@lechappeebelle.team](mailto:coucou@lechappeebelle.team)
-`
+e 
